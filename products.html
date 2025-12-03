@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Future Vidhut Tech</title>
+    <meta name="description" content="Explore our catalog of electrical connectors, cable lugs, cable glands, and ferrules.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="assets/css/styles.css" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              navy: { 900: '#0B2940', 800: '#163A57', 950: '#081221' },
+              copper: { 500: '#D87C2A', 600: '#B8651B' },
+              teal: { 500: '#0FB3A3' },
+              surface: { light: '#F3F7FB', dark: '#111827' }
+            },
+            fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Poppins', 'sans-serif'] },
+            animation: { 'fade-in': 'fadeIn 0.5s ease-out forwards' }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-white dark:bg-navy-950 text-slate-800 dark:text-slate-200 transition-colors duration-300 page-products">
+    
+    <nav class="fixed w-full z-40 transition-all duration-300 bg-transparent py-5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <img src="assets/images/new_company_logo.png" alt="Future Vidhut Tech Logo" class="w-8 h-8">
+                    <span class="font-display font-bold text-xl tracking-tight text-white brand-text">Future Vidhut Tech</span>
+                </a>
+                <div class="hidden lg:flex items-center space-x-6">
+                    <a href="index.html" class="nav-link text-sm font-medium transition-colors text-slate-100 hover:text-copper-400">Home</a>
+                    <a href="products.html" class="nav-link text-sm font-medium transition-colors text-copper-500 font-bold active-link">Products</a>
+                    <a href="about.html" class="nav-link text-sm font-medium transition-colors text-slate-100 hover:text-copper-400">About</a>
+                    <a href="careers.html" class="nav-link text-sm font-medium transition-colors text-slate-100 hover:text-copper-400">Careers</a>
+                    <a href="contact.html" class="nav-link text-sm font-medium transition-colors text-slate-100 hover:text-copper-400">Contact</a>
+                    
+                    <button class="theme-toggle p-2 rounded-full text-slate-100 hover:bg-white/10 transition-colors">
+                        <svg class="icon-sun w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                        <svg class="icon-moon w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+                    </button>
+                    <button class="open-quote-modal bg-copper-600 hover:bg-copper-700 text-white px-5 py-2 rounded-lg text-sm font-semibold transition-all hover:shadow-lg hover:-translate-y-0.5">Request Quote</button>
+                </div>
+                <div class="lg:hidden flex items-center space-x-4">
+                    <button class="theme-toggle p-2 rounded-full text-white"><svg class="icon-sun w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg><svg class="icon-moon w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg></button>
+                    <button id="mobile-menu-btn" class="p-2 text-white"><svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg><svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg></button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="lg:hidden absolute top-full left-0 w-full bg-white dark:bg-navy-950 border-b border-slate-100 dark:border-navy-800 shadow-xl transition-all duration-300 ease-in-out transform origin-top scale-y-0 opacity-0 invisible">
+             <div class="px-4 py-6 space-y-4">
+                <a href="index.html" class="block text-base font-medium text-navy-900 dark:text-slate-200">Home</a>
+                <a href="products.html" class="block text-base font-medium text-copper-700 dark:text-copper-500">Products</a>
+                <a href="about.html" class="block text-base font-medium text-navy-900 dark:text-slate-200">About</a>
+                <a href="careers.html" class="block text-base font-medium text-navy-900 dark:text-slate-200">Careers</a>
+                <a href="contact.html" class="block text-base font-medium text-navy-900 dark:text-slate-200">Contact</a>
+                <button class="open-quote-modal w-full mt-4 bg-copper-600 text-white py-3 rounded-lg font-semibold hover:bg-copper-700">Request Quote</button>
+             </div>
+        </div>
+    </nav>
+
+    <div class="pt-32 min-h-screen bg-surface-light dark:bg-navy-950">
+        <div class="absolute top-0 left-0 right-0 h-[400px] z-0 overflow-hidden" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=2000&q=80" alt="Industrial manufacturing facility" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-navy-900/85"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">Product Catalog</h1>
+            <p class="text-lg text-slate-300 max-w-2xl mx-auto">Explore our comprehensive range of electrical connection solutions. All products are manufactured to international standards (IEC, DIN, UL).</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-24">
+                <a href="product-detail.html?slug=heavy-duty-cable-lugs" class="bg-white dark:bg-navy-900 rounded-xl shadow-sm border border-slate-100 dark:border-navy-800 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+                    <div class="h-64 bg-slate-200 relative overflow-hidden">
+                        <img src="assets/images/Assortment of Cable Lugs and Connectors.png?auto=format&fit=crop&w=800&q=80" alt="Lugs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wide mb-2">Cable Lugs</div>
+                        <h2 class="text-xl font-bold text-navy-900 dark:text-white mb-3">Heavy Duty Cable Lugs</h2>
+                        <div class="mt-auto pt-4 border-t border-slate-100 dark:border-navy-800 flex items-center text-copper-600 dark:text-copper-500 font-semibold text-sm">View Details <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></div>
+                    </div>
+                </a>
+                
+                <a href="product-detail.html?slug=brass-cable-glands" class="bg-white dark:bg-navy-900 rounded-xl shadow-sm border border-slate-100 dark:border-navy-800 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+                    <div class="h-64 bg-slate-200 relative overflow-hidden">
+                        <img src="assets/images/Cable Glands in Precise Detail.png?auto=format&fit=crop&w=800&q=80" alt="Glands" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wide mb-2">Cable Glands</div>
+                        <h2 class="text-xl font-bold text-navy-900 dark:text-white mb-3">Industrial Cable Glands</h2>
+                        <div class="mt-auto pt-4 border-t border-slate-100 dark:border-navy-800 flex items-center text-copper-600 dark:text-copper-500 font-semibold text-sm">View Details <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></div>
+                    </div>
+                </a>
+
+                <a href="product-detail.html?slug=copper-ferrules" class="bg-white dark:bg-navy-900 rounded-xl shadow-sm border border-slate-100 dark:border-navy-800 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+                    <div class="h-64 bg-slate-200 relative overflow-hidden">
+                        <img src="assets/images/Metal Ferrules in Various Sizes.png?auto=format&fit=crop&w=800&q=80" alt="Ferrules" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wide mb-2">Terminals & Ferrules</div>
+                        <h2 class="text-xl font-bold text-navy-900 dark:text-white mb-3">Industrial Terminals & Ferrules</h2>
+                        <div class="mt-auto pt-4 border-t border-slate-100 dark:border-navy-800 flex items-center text-copper-600 dark:text-copper-500 font-semibold text-sm">View Details <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></div>
+                    </div>
+                </a>
+
+                 <a href="product-detail.html?slug=bi-metallic-connectors" class="bg-white dark:bg-navy-900 rounded-xl shadow-sm border border-slate-100 dark:border-navy-800 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+                    <div class="h-64 bg-slate-200 relative overflow-hidden">
+                        <img src="assets/images/Bimetalliuc connectors.png?auto=format&fit=crop&w=800&q=80" alt="Connectors" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wide mb-2">Connectors</div>
+                        <h2 class="text-xl font-bold text-navy-900 dark:text-white mb-3">Bi-Metallic Connectors</h2>
+                        <div class="mt-auto pt-4 border-t border-slate-100 dark:border-navy-800 flex items-center text-copper-600 dark:text-copper-500 font-semibold text-sm">View Details <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></div>
+                    </div>
+                </a>
+
+                 <a href="product-detail.html?slug=custom-machined-terminals" class="bg-white dark:bg-navy-900 rounded-xl shadow-sm border border-slate-100 dark:border-navy-800 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+                    <div class="h-64 bg-slate-200 relative overflow-hidden">
+                        <img src="assets/images/Precision Engineered Metal Components.png?auto=format&fit=crop&w=800&q=80" alt="Custom" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wide mb-2">Custom Parts</div>
+                        <h2 class="text-xl font-bold text-navy-900 dark:text-white mb-3">Custom Machined Terminals</h2>
+                        <div class="mt-auto pt-4 border-t border-slate-100 dark:border-navy-800 flex items-center text-copper-600 dark:text-copper-500 font-semibold text-sm">View Details <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></div>
+                    </div>
+                </a>
+
+                 <a href="product-detail.html?slug=earthing-accessories" class="bg-white dark:bg-navy-900 rounded-xl shadow-sm border border-slate-100 dark:border-navy-800 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+                    <div class="h-64 bg-slate-200 relative overflow-hidden">
+                        <img src="assets/images/Other Accessories.png"alt="Earthing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wide mb-2">Accessories</div>
+                        <h2 class="text-xl font-bold text-navy-900 dark:text-white mb-3">Other Accessories</h2>
+                        <div class="mt-auto pt-4 border-t border-slate-100 dark:border-navy-800 flex items-center text-copper-600 dark:text-copper-500 font-semibold text-sm">View Details <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+    
+    <footer class="bg-navy-950 text-slate-300 pt-16 pb-8 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-2">
+                         <img src="assets/images/new_company_logo.png" alt="Future Vidhut Tech Logo" class="w-6 h-6 mr-1">
+                        <span class="font-display font-bold text-xl text-white tracking-tight">Future Vidhut Tech</span>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed max-w-xs">Precision manufacturers of high-quality electrical connectors, terminals, and custom machined components for global industries.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="products.html" class="hover:text-copper-500 transition-colors">Products</a></li>
+                        <li><a href="about.html" class="hover:text-copper-500 transition-colors">About Us</a></li>
+                        <li><a href="careers.html" class="hover:text-copper-500 transition-colors">Careers</a></li>
+                        <li><a href="contact.html" class="hover:text-copper-500 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Contact Us</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-copper-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>326,Building No 3, TCS Ashirwad Industrial Estate, Ram Mandir Road, Goregaon(West)<br/>Mumbai, Maharashtra, 400104</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-copper-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <span>+91 92241 23941, +91 81083 56085</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-copper-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <span>sales@techvidhut.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-navy-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500">
+                <p>&copy; 2025 Future Vidhut Tech. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-slate-300">Privacy Policy</a>
+                    <a href="#" class="hover:text-slate-300">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="quote-modal" class="modal-overlay fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 hidden">
+        <div class="absolute inset-0 bg-navy-900/80 backdrop-blur-sm transition-opacity close-modal cursor-pointer"></div>
+        <div class="relative w-full max-w-2xl bg-white dark:bg-navy-900 rounded-xl shadow-2xl ring-1 ring-white/10 transform transition-all flex flex-col max-h-[90vh] overflow-y-auto">
+             <div class="flex items-center justify-between p-6 border-b border-slate-200 dark:border-slate-700">
+                <h3 class="text-xl font-display font-semibold text-navy-900 dark:text-white">Request a Quote</h3>
+                <button class="close-modal text-slate-500 hover:text-copper-600 transition-colors p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-navy-800">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <div class="p-6">
+                <form class="space-y-6">
+                    <div class="bg-slate-50 dark:bg-navy-800/50 p-5 rounded-xl border border-slate-100 dark:border-navy-800">
+                        <h4 class="text-xs font-bold text-navy-900 dark:text-white uppercase tracking-wider mb-4 flex items-center opacity-80">Contact Information</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <input type="text" placeholder="Full Name *" class="w-full px-4 py-2.5 rounded-lg border border-slate-200 dark:border-navy-700 bg-white dark:bg-navy-900 dark:text-white">
+                            <input type="email" placeholder="Email Address *" class="w-full px-4 py-2.5 rounded-lg border border-slate-200 dark:border-navy-700 bg-white dark:bg-navy-900 dark:text-white">
+                            <input type="text" placeholder="Company Name" class="w-full px-4 py-2.5 rounded-lg border border-slate-200 dark:border-navy-700 bg-white dark:bg-navy-900 dark:text-white">
+                            <input type="tel" placeholder="Phone Number" class="w-full px-4 py-2.5 rounded-lg border border-slate-200 dark:border-navy-700 bg-white dark:bg-navy-900 dark:text-white">
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-navy-900 dark:text-white uppercase tracking-wider mb-4 flex items-center opacity-80">Project Specs</h4>
+                        <div class="space-y-4">
+                            <select class="w-full px-4 py-3 rounded-lg border border-slate-200 dark:border-navy-700 bg-white dark:bg-navy-900 dark:text-white">
+                                <option>Product Interest</option>
+                                <option>Heavy Duty Cable Lugs</option>
+                                <option>Brass Cable Glands</option>
+                                <option>Copper Ferrules</option>
+                            </select>
+                            <textarea rows="3" placeholder="Requirements..." class="w-full px-4 py-3 rounded-lg border border-slate-200 dark:border-navy-700 bg-white dark:bg-navy-900 dark:text-white"></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full bg-copper-600 hover:bg-copper-700 text-white font-bold py-4 rounded-xl shadow-lg">Submit Quote Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
